@@ -14,6 +14,17 @@ A collection of applied AI experiments focused on integration patterns, not toy 
 
 ---
 
+## Project Structure
+
+```
+AI-Examples/
+├── infinite-bedtime-story/   ← Python / FastAPI / React — AWS Bedrock generative pipeline
+├── OpenAITraduzirAudio/      ← C# CLR — OpenAI Whisper inside SQL Server
+└── SWLinkedInAPI/            ← Node.js — LinkedIn automation experiment
+```
+
+---
+
 ## Examples
 
 | Project | Description | Stack |
@@ -43,6 +54,28 @@ A collection of applied AI experiments focused on integration patterns, not toy 
 - **FastAPI + React** — full-stack interface for the bedtime story app
 - **C# / SQL Server CLR** — .NET integration embedded in stored procedures
 - **Node.js** — automation scripts
+
+## Getting Started
+
+Each project is self-contained. Navigate to the project folder and follow its own setup:
+
+```bash
+# Python projects (infinite-bedtime-story)
+cd infinite-bedtime-story
+python -m venv .venv && .venv\Scripts\activate   # Windows
+pip install -r requirements.txt
+cp .env.example .env   # fill in your API keys
+python main.py
+
+# Node.js projects (SWLinkedInAPI)
+cd SWLinkedInAPI
+npm install
+node index.js
+```
+
+The C# project (`OpenAITraduzirAudio`) requires Visual Studio and SQL Server — see the folder's source for deployment instructions.
+
+---
 
 ## Security Notes
 
