@@ -1,0 +1,15 @@
+{
+  "name": "swlinkedinapi",
+  "version": "1.0.0",
+  "description": "",
+  "main": "swlinkedinapi.js",
+  "scripts": {
+    "start": "node swlinkedinapi.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "SWSoft",
+  "license": "ISC",
+  "dependencies": {
+    "linkedin-private-api": "^1.1.2"
+  }
+}

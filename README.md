@@ -18,10 +18,9 @@ A collection of applied AI experiments focused on integration patterns, not toy 
 
 | Project | Description | Stack |
 |---|---|---|
-| [AIPhytonExamples](https://github.com/LucasRios/AIPhytonExamples) | Python AI examples — LLM calls, prompt patterns, data processing with AI | Python / OpenAI |
-| [AWSInfiniteBedtimeStory](https://github.com/LucasRios/AWSInfiniteBedtimeStory) | Generative AI pipeline on AWS Bedrock — produces infinite narrative content triggered by Lambda | Python / AWS Bedrock |
-| [SQLServerDLL-OpenAITraduzirAudio](https://github.com/LucasRios/SQLServerDLL-OpenAITraduzirAudio) | OpenAI Whisper audio transcription and translation invoked from inside SQL Server CLR | C# / OpenAI |
-| [Node-LinkedIn-NaoOficial](https://github.com/LucasRios/Node-LinkedIn-NaoOficial) | LinkedIn automation experiment using unofficial API — connection invites and invite listing | Node.js |
+| [infinite-bedtime-story](infinite-bedtime-story/) | Generative AI agent on AWS Bedrock — interactive bedtime story with real-time plot twists, Polly narration and Nova Canvas illustrations | Python / AWS Bedrock / React |
+| [OpenAITraduzirAudio](OpenAITraduzirAudio/) | OpenAI Whisper audio transcription invoked directly from inside SQL Server via a CLR stored procedure | C# / OpenAI / SQL Server CLR |
+| [SWLinkedInAPI](SWLinkedInAPI/) | LinkedIn automation experiment using unofficial API — connection invite listing and sending | Node.js |
 
 ---
 
@@ -38,10 +37,18 @@ A collection of applied AI experiments focused on integration patterns, not toy 
 ## Tech Stack
 
 - **Python 3.10+** — primary scripting language
-- **OpenAI API** — GPT, Whisper
-- **AWS Bedrock** — managed generative AI on AWS
-- **AWS Lambda** — serverless AI pipeline execution
+- **OpenAI API** — Whisper (audio transcription), TTS (text-to-speech)
+- **AWS Bedrock** — Amazon Nova (text + image generation), Amazon Polly (neural TTS)
+- **Strands Agents SDK** — tool-based agent orchestration on AWS
+- **FastAPI + React** — full-stack interface for the bedtime story app
+- **C# / SQL Server CLR** — .NET integration embedded in stored procedures
 - **Node.js** — automation scripts
+
+## Security Notes
+
+- **Never commit `.env` files** — use `.env.example` as template and add `.env` to `.gitignore`
+- **Credentials via environment variables** — all API keys (OpenAI, AWS, WebDAV) are read from `os.environ` / `Environment.GetEnvironmentVariable`
+- **`sessions.json` is gitignored** — LinkedIn auth tokens are ephemeral and must not be tracked
 
 ---
 
